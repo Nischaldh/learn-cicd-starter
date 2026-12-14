@@ -30,7 +30,7 @@ jobs:
               with:
                 project_id: notely-10
                 workload_identity_provider: 'projects/588472216312/locations/global/workloadIdentityPools/github/providers/my-repo'
-                service-account: 'cloud-run-deployer@notely-10.iam.gserviceaccount.com'
+                service_account: 'cloud-run-deployer@notely-10.iam.gserviceaccount.com'
 
 
             - name: Set up Google Cloud CLI
