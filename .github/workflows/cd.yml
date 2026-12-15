@@ -40,6 +40,7 @@ jobs:
                 workload_identity_provider: 'projects/588472216312/locations/global/workloadIdentityPools/github/providers/my-repo'
                 service_account: 'cloud-run-deployer@notely-10.iam.gserviceaccount.com'
 
+
             - name: Set up Google Cloud CLI
               uses: google-github-actions/setup-gcloud@v3
               with:
